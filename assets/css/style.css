@@ -2886,6 +2886,10 @@ html.offer-open { overflow: hidden; }
 @media (max-width: 1080px) {
   .nav__links, .nav__cta .btn, .nav__icon { display: none; }
   .nav__toggle { display: inline-flex; }
+  /* The links are hidden, so the empty nav must not hold the toggle in the
+     middle: drop its fixed margin and push the CTA group to the far right. */
+  .nav__primary { margin-left: 0; }
+  .nav__cta { margin-left: auto; }
 }
 
 /* ---------------------------------------------------------
